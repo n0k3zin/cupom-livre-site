@@ -3,27 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade | Cupom Livre para Mercado Livre, Shopee e AliExpress</title>
-<meta name="description" content="Conheça a Política de Privacidade do Cupom Livre para Mercado Livre, Shopee e AliExpress: dados tratados, segurança, retenção, afiliado e contato.">
+<title>Política de Privacidade | Cupom Livre</title>
+<meta name="description" content="Saiba como a extensão Cupom Livre trata dados no Mercado Livre, Shopee e AliExpress: o que coleta, o que não coleta, segurança, retenção, afiliado e contato.">
 <meta name="application-name" content="Cupom Livre">
 <meta name="author" content="Cupom Livre">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="googlebot" content="index, follow, max-image-preview:large">
-<meta name="theme-color" content="#1869e7">
+<meta name="theme-color" content="#f7f9fe">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070c18">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="https://cupomlivre.net/privacidade/">
-<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
-<meta property="og:title" content="Política de Privacidade | Cupom Livre para Mercado Livre, Shopee e AliExpress">
-<meta property="og:description" content="Saiba como a extensão Cupom Livre trata dados ao operar no Mercado Livre, Shopee e AliExpress, como protege áreas sensíveis e como funciona o recurso opcional de afiliado.">
+<link rel="icon" href="../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/icon-16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../manifest.webmanifest">
+
+<script>
+  /* Tema antes da primeira pintura: evita piscar branco no modo escuro. */
+  (function () {
+    var html = document.documentElement;
+    html.className += " js";
+    /* Rede de segurança: se o site.js não carregar, libera o conteúdo animado. */
+    window.setTimeout(function () {
+      if (!window.cupomLivreReady) html.classList.remove("js");
+    }, 2500);
+    var stored = null;
+    try { stored = localStorage.getItem("cupom-livre:theme"); } catch (e) {}
+    if (stored === "dark" || stored === "light") {
+      html.setAttribute("data-theme", stored);
+    } else {
+      html.setAttribute(
+        "data-theme",
+        window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light"
+      );
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../assets/site.css">
+
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://cupomlivre.net/privacidade/">
-<meta property="og:image" content="https://cupomlivre.net/assets/hero-extension-preview.svg">
-<meta property="og:image:alt" content="Política de privacidade da extensão Cupom Livre">
 <meta property="og:site_name" content="Cupom Livre">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://cupomlivre.net/privacidade/">
+<meta property="og:title" content="Política de Privacidade | Cupom Livre">
+<meta property="og:description" content="Dados tratados, segurança, retenção e uso opcional de afiliado no Mercado Livre, Shopee e AliExpress.">
+<meta property="og:image" content="https://cupomlivre.net/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Política de Privacidade da extensão Cupom Livre">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Política de Privacidade | Cupom Livre para Mercado Livre, Shopee e AliExpress">
-<meta name="twitter:description" content="Dados tratados, segurança, retenção e uso opcional de afiliado no Mercado Livre, Shopee e AliExpress.">
-<meta name="twitter:image" content="https://cupomlivre.net/assets/hero-extension-preview.svg">
+<meta name="twitter:title" content="Política de Privacidade | Cupom Livre">
+<meta name="twitter:description" content="O que a extensão Cupom Livre coleta e o que não coleta nos três marketplaces, com segurança, retenção e contato.">
+<meta name="twitter:image" content="https://cupomlivre.net/assets/og-cover.png">
+<meta name="twitter:image:alt" content="Política de Privacidade da extensão Cupom Livre">
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,21 +69,21 @@
       "name": "Cupom Livre",
       "url": "https://cupomlivre.net/",
       "inLanguage": "pt-BR",
-      "description": "Site oficial da extensão Cupom Livre para Mercado Livre, Shopee e AliExpress."
+      "description": "Site oficial do Cupom Livre, extensão gratuita para Chrome que reúne cupons do Mercado Livre, Shopee e AliExpress."
     },
     {
       "@type": "WebPage",
       "@id": "https://cupomlivre.net/privacidade/#webpage",
       "url": "https://cupomlivre.net/privacidade/",
-      "name": "Política de Privacidade | Cupom Livre para Mercado Livre, Shopee e AliExpress",
-      "description": "Política de Privacidade da extensão Cupom Livre para Mercado Livre, Shopee e AliExpress, com informações sobre dados tratados, segurança, retenção e uso opcional de afiliado.",
+      "name": "Política de Privacidade | Cupom Livre",
+      "description": "Política de Privacidade da extensão Cupom Livre: dados tratados, dados não coletados, checkout, afiliado, segurança, retenção e contato.",
       "inLanguage": "pt-BR",
       "dateModified": "2026-09-18",
       "isPartOf": {
         "@id": "https://cupomlivre.net/#website"
       },
       "about": {
-        "@id": "https://cupomlivre.net/#software"
+        "@id": "https://cupomlivre.net/#app"
       },
       "breadcrumb": {
         "@id": "https://cupomlivre.net/privacidade/#breadcrumb"
@@ -56,19 +91,23 @@
     },
     {
       "@type": "SoftwareApplication",
-      "@id": "https://cupomlivre.net/#software",
+      "@id": "https://cupomlivre.net/#app",
       "name": "Cupom Livre",
       "applicationCategory": "BrowserApplication",
+      "applicationSubCategory": "Extensão de navegador",
       "operatingSystem": "Chrome, Windows, macOS, Linux, ChromeOS",
-      "browserRequirements": "Google Chrome ou navegador compatível com extensões para o Chrome",
-      "description": "Extensão para o Chrome que ajuda a encontrar e coletar cupons disponíveis no Mercado Livre, Shopee e AliExpress.",
+      "browserRequirements": "Google Chrome ou navegador compatível com extensões do Chrome",
+      "description": "Extensão para Chrome que reúne cupons do Mercado Livre, Shopee e AliExpress, com coleta em 1 clique e coleta automática por plataforma.",
       "url": "https://cupomlivre.net/",
       "downloadUrl": "https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco",
       "isAccessibleForFree": true,
+      "inLanguage": "pt-BR",
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "BRL"
+        "priceCurrency": "BRL",
+        "availability": "https://schema.org/InStock",
+        "url": "https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco"
       }
     },
     {
@@ -92,689 +131,335 @@
   ]
 }
 </script>
-<style>
-      :root {
-        color-scheme: light;
-        --blue: #1869e7;
-        --blue-dark: #0f58c8;
-        --green: #177245;
-        --red: #a12b2b;
-        --amber: #8a5b00;
-        --ink: #111827;
-        --text: #172033;
-        --muted: #5d6a7f;
-        --line: #e4eaf2;
-        --soft: #f6f8fb;
-        --panel: #ffffff;
-        --blue-soft: #edf4ff;
-        --green-soft: #e9f8ef;
-        --shadow: 0 18px 42px rgba(20, 31, 54, 0.1);
-      }
+</head>
 
-      * {
-        box-sizing: border-box;
-      }
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<div class="progress" data-progress aria-hidden="true"></div>
 
-      html {
-        scroll-behavior: smooth;
-      }
+<!-- Símbolos reutilizados nos ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v11M7.5 10.5 12 15l4.5-4.5M4.5 20h15"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2.5 12h2M19.5 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-8 8"/><path d="M18 14v4.5A1.5 1.5 0 0 1 16.5 20h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.2-7.5 9.5-4.4-1.3-7.5-4.9-7.5-9.5V6L12 3Z"/><path d="M8.8 11.8l2.2 2.2 4.2-4.4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+</svg>
 
-      body {
-        margin: 0;
-        background:
-          linear-gradient(180deg, #eef4ff 0, #f6f8fb 310px),
-          var(--soft);
-        color: var(--text);
-        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-        letter-spacing: 0;
-      }
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../" aria-label="Cupom Livre — página inicial">
+      <img class="brand__img" src="../assets/icon-128.png" alt="" width="46" height="46" decoding="async">
+      <span class="brand__text">
+        <strong>Cupom Livre</strong>
+        <small>Mercado Livre · Shopee · AliExpress</small>
+      </span>
+    </a>
 
-      a {
-        color: inherit;
-      }
+    <nav class="nav" aria-label="Navegação principal">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="../#como-funciona">Como funciona</a></li>
+        <li><a class="nav__link" href="../#modos">Modos</a></li>
+        <li><a class="nav__link" href="../#plataformas">Plataformas</a></li>
+        <li><a class="nav__link" href="../#duvidas">Dúvidas</a></li>
+      </ul>
+    </nav>
 
-      .site {
-        width: min(1160px, calc(100% - 32px));
-        margin: 0 auto;
-        padding: 26px 0 64px;
-      }
+    <div class="site-header__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Tema escuro" title="Alternar tema claro/escuro">
+        <svg class="icon" data-theme-icon="moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        <svg class="icon" data-theme-icon="sun" aria-hidden="true" hidden><use href="#i-sun"></use></svg>
+      </button>
+      <a class="btn btn--primary btn--sm" href="https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco" target="_blank" rel="noopener">
+        Instalar grátis
+        <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+      </a>
+      <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-mobile" aria-label="Abrir menu de navegação">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+    </div>
+  </div>
 
-      .topbar {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 18px;
-        margin-bottom: 34px;
-      }
+  <nav class="mobile-nav" id="menu-mobile" data-mobile-nav aria-label="Navegação mobile" hidden>
+    <div class="wrap">
+      <ul class="mobile-nav__list">
+        <li><a class="mobile-nav__link" href="../#como-funciona">Como funciona</a></li>
+        <li><a class="mobile-nav__link" href="../#modos">Modos de coleta</a></li>
+        <li><a class="mobile-nav__link" href="../#plataformas">Plataformas</a></li>
+        <li><a class="mobile-nav__link" href="../#duvidas">Dúvidas</a></li>
+      </ul>
+      <a class="btn btn--primary btn--block" href="https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco" target="_blank" rel="noopener">
+        Adicionar ao Chrome
+        <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+      </a>
+    </div>
+  </nav>
+</header>
 
-      .brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 12px;
-        color: var(--ink);
-        text-decoration: none;
-      }
+<main id="conteudo" tabindex="-1">
 
-      .brand-mark {
-        display: grid;
-        width: 44px;
-        height: 44px;
-        place-items: center;
-        border-radius: 14px;
-        background: var(--blue);
-        box-shadow: 0 10px 24px rgba(24, 105, 231, 0.24);
-      }
+  <section class="doc-hero" aria-labelledby="titulo-politica">
+    <div class="wrap">
+      <nav aria-label="Trilha de navegação">
+        <ol class="crumbs">
+          <li><a href="../">Cupom Livre</a></li>
+          <li><span aria-current="page">Política de Privacidade</span></li>
+        </ol>
+      </nav>
 
-      .brand-mark svg {
-        width: 34px;
-        height: 34px;
-      }
-
-      .brand strong {
-        display: block;
-        font-size: 18px;
-        line-height: 1.1;
-      }
-
-      .brand span span {
-        color: var(--muted);
-        font-size: 13px;
-      }
-
-      .topbar nav {
-        display: flex;
-        gap: 10px;
-      }
-
-      .nav-link {
-        display: inline-flex;
-        min-height: 40px;
-        align-items: center;
-        justify-content: center;
-        padding: 0 14px;
-        border-radius: 12px;
-        color: #536379;
-        font-size: 14px;
-        font-weight: 800;
-        text-decoration: none;
-      }
-
-      .nav-link--primary {
-        background: var(--blue);
-        color: #ffffff;
-        box-shadow: 0 10px 22px rgba(24, 105, 231, 0.2);
-      }
-
-      .hero {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) 360px;
-        gap: 26px;
-        align-items: stretch;
-        margin-bottom: 26px;
-      }
-
-      .hero-main,
-      .summary-card,
-      .article-card,
-      .toc {
-        border: 1px solid var(--line);
-        border-radius: 20px;
-        background: rgba(255, 255, 255, 0.92);
-        box-shadow: var(--shadow);
-      }
-
-      .hero-main {
-        padding: 34px;
-      }
-
-      h1,
-      h2,
-      h3,
-      p {
-        margin: 0;
-      }
-
-      h1 {
-        max-width: 800px;
-        color: var(--ink);
-        font-size: clamp(34px, 5.5vw, 58px);
-        line-height: 1.03;
-        letter-spacing: 0;
-      }
-
-      .updated {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        min-height: 30px;
-        margin-bottom: 20px;
-        padding: 5px 10px;
-        border-radius: 999px;
-        background: var(--green-soft);
-        color: var(--green);
-        font-size: 12px;
-        font-weight: 800;
-      }
-
-      .dot {
-        width: 8px;
-        height: 8px;
-        border-radius: 50%;
-        background: currentColor;
-      }
-
-      .lead {
-        max-width: 760px;
-        margin-top: 20px;
-        color: var(--muted);
-        font-size: 18px;
-        line-height: 1.68;
-      }
-
-      .hero-grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 12px;
-        margin-top: 28px;
-      }
-
-      .hero-stat {
-        min-height: 118px;
-        padding: 16px;
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        background: #f8fbff;
-      }
-
-      .hero-stat strong {
-        display: block;
-        color: var(--ink);
-        font-size: 24px;
-        line-height: 1;
-      }
-
-      .hero-stat span {
-        display: block;
-        margin-top: 10px;
-        color: var(--muted);
-        font-size: 13px;
-        line-height: 1.45;
-      }
-
-      .summary-card {
-        padding: 22px;
-      }
-
-      .summary-card h2 {
-        color: var(--ink);
-        font-size: 20px;
-        line-height: 1.2;
-      }
-
-      .summary-list {
-        display: grid;
-        gap: 12px;
-        margin-top: 18px;
-      }
-
-      .summary-item {
-        display: grid;
-        grid-template-columns: 34px minmax(0, 1fr);
-        gap: 12px;
-        align-items: center;
-        padding: 12px;
-        border-radius: 14px;
-        background: #f8fbff;
-      }
-
-      .summary-icon {
-        display: inline-flex;
-        width: 34px;
-        height: 34px;
-        align-items: center;
-        justify-content: center;
-        justify-self: center;
-        align-self: center;
-        border-radius: 11px;
-        background: var(--blue-soft);
-        color: var(--blue);
-        flex: 0 0 auto;
-        line-height: 0;
-        margin: 0;
-      }
-
-      .summary-icon svg {
-        width: 18px;
-        height: 18px;
-        display: block;
-        fill: none;
-        stroke: currentColor;
-        stroke-width: 2.3;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-      }
-
-      .summary-item strong {
-        display: block;
-        color: var(--text);
-        font-size: 13px;
-        line-height: 1.25;
-      }
-
-      .summary-item div > span {
-        display: block;
-        margin-top: 4px;
-        color: var(--muted);
-        font-size: 12px;
-        line-height: 1.45;
-      }
-
-      .content-layout {
-        display: grid;
-        grid-template-columns: 260px minmax(0, 1fr);
-        gap: 24px;
-        align-items: start;
-      }
-
-      .toc {
-        position: sticky;
-        top: 18px;
-        padding: 18px;
-        box-shadow: none;
-      }
-
-      .toc strong {
-        display: block;
-        color: var(--ink);
-        font-size: 14px;
-      }
-
-      .toc nav {
-        display: grid;
-        gap: 4px;
-        margin-top: 12px;
-      }
-
-      .toc a {
-        display: block;
-        padding: 9px 10px;
-        border-radius: 10px;
-        color: #536379;
-        font-size: 13px;
-        font-weight: 700;
-        text-decoration: none;
-      }
-
-      .toc a:hover {
-        background: var(--blue-soft);
-        color: #155ac9;
-      }
-
-      .article-card {
-        padding: 34px;
-      }
-
-      .section {
-        padding: 28px 0;
-        border-bottom: 1px solid var(--line);
-      }
-
-      .section:first-child {
-        padding-top: 0;
-      }
-
-      .section:last-child {
-        padding-bottom: 0;
-        border-bottom: 0;
-      }
-
-      .section h2 {
-        color: var(--ink);
-        font-size: 24px;
-        line-height: 1.25;
-      }
-
-      .section p {
-        margin-top: 12px;
-        color: var(--muted);
-      }
-
-      ul {
-        display: grid;
-        gap: 10px;
-        margin: 16px 0 0;
-        padding: 0;
-        list-style: none;
-      }
-
-      li {
-        position: relative;
-        padding-left: 24px;
-        color: var(--muted);
-      }
-
-      li::before {
-        position: absolute;
-        top: 0.68em;
-        left: 4px;
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: var(--blue);
-        content: "";
-      }
-
-      .notice {
-        margin-top: 18px;
-        padding: 16px;
-        border: 1px solid #cdebd9;
-        border-radius: 16px;
-        background: #f1fbf5;
-        color: #286146;
-      }
-
-      .warning {
-        border-color: #f2ddb5;
-        background: #fff8e8;
-        color: var(--amber);
-      }
-
-      footer {
-        margin-top: 34px;
-        padding-top: 20px;
-        border-top: 1px solid var(--line);
-        color: var(--muted);
-        font-size: 13px;
-      }
-
-      @media (max-width: 960px) {
-        .hero,
-        .content-layout {
-          grid-template-columns: 1fr;
-        }
-
-        .toc {
-          position: static;
-        }
-
-        .toc nav {
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-        }
-      }
-
-      @media (max-width: 700px) {
-        .site {
-          width: min(100% - 24px, 1160px);
-          padding-top: 18px;
-        }
-
-        .topbar {
-          align-items: flex-start;
-          flex-direction: column;
-          margin-bottom: 20px;
-        }
-
-        .topbar nav {
-          width: 100%;
-        }
-
-        .nav-link {
-          flex: 1 1 0;
-        }
-
-        .hero-main,
-        .summary-card,
-        .article-card,
-        .toc {
-          border-radius: 16px;
-          padding: 22px;
-        }
-
-        .hero-grid,
-        .toc nav {
-          grid-template-columns: 1fr;
-        }
-
-        h1 {
-          font-size: 36px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <main class="site">
-      <header class="topbar">
-        <a class="brand" href="/" rel="home" aria-label="Cupom Livre — página inicial">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 20.5C10 17.46 12.46 15 15.5 15H32.5C35.54 15 38 17.46 38 20.5V27.5C38 30.54 35.54 33 32.5 33H15.5C12.46 33 10 30.54 10 27.5V20.5Z" fill="white"/>
-              <circle cx="10" cy="24" r="3" fill="#1869E7"/>
-              <circle cx="38" cy="24" r="3" fill="#1869E7"/>
-              <path d="M20 29L28.5 19" stroke="#1869E7" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="19" cy="20" r="2" fill="#1869E7"/>
-              <circle cx="29" cy="28" r="2" fill="#1869E7"/>
-            </svg>
-          </span>
-          <span>
-            <strong>Cupom Livre</strong>
-            <span>Política pública da extensão</span>
-          </span>
-        </a>
-        <nav aria-label="Navegação principal">
-          <a class="nav-link" href="/">Início</a>
-          <a class="nav-link nav-link--primary" href="#contato">Contato e suporte</a>
-        </nav>
-      </header>
-
-      <section class="hero" aria-labelledby="privacy-title">
-        <div class="hero-main">
-          <p class="updated"><span class="dot"></span>Última atualização: <time datetime="2026-09-18">18 de setembro de 2026</time></p>
-          <h1 id="privacy-title">Política de Privacidade da extensão Cupom Livre.</h1>
-          <p class="lead">
-            O Cupom Livre é uma extensão para o Chrome que ajuda os usuários a encontrar e coletar
-            cupons disponíveis no Mercado Livre, Shopee e AliExpress e, opcionalmente, a abrir
-            ofertas por meio de links de afiliado em marketplaces compatíveis, com aviso claro e controles locais.
+      <div class="doc-hero__grid">
+        <div class="doc-hero__copy">
+          <p class="updated">
+            <span class="dot" aria-hidden="true"></span>
+            Atualizada em <time datetime="2026-09-18">18 de setembro de 2026</time>
+            <span class="updated__sep" aria-hidden="true">·</span>
+            <span class="updated__time">leitura de 3 min</span>
           </p>
-          <div class="hero-grid" aria-label="Resumo rápido da Política de Privacidade">
-            <div class="hero-stat">
-              <strong>0</strong>
-              <span>senhas, dados de cartão, CPF ou dados bancários coletados</span>
-            </div>
-            <div class="hero-stat">
-              <strong>Local</strong>
-              <span>preferências armazenadas no navegador do usuário</span>
-            </div>
-            <div class="hero-stat">
-              <strong>HTTPS</strong>
-              <span>comunicação em produção protegida com o serviço de apoio</span>
-            </div>
-          </div>
+
+          <h1 class="doc-title" id="titulo-politica">Política de Privacidade da extensão Cupom Livre.</h1>
+
+          <p class="doc-lede">
+            O Cupom Livre é uma extensão para o Chrome que ajuda você a encontrar e coletar cupons
+            no Mercado Livre, Shopee e AliExpress e, opcionalmente, a abrir ofertas por links de
+            afiliado — sempre com aviso claro e controles locais.
+          </p>
         </div>
 
-        <aside class="summary-card" aria-label="Resumo de segurança">
-          <h2>Compromissos principais</h2>
-          <div class="summary-list">
-            <div class="summary-item">
-              <span class="summary-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M19 5L5 19"/>
-                  <circle cx="7.5" cy="7.5" r="2.2"/>
-                  <circle cx="16.5" cy="16.5" r="2.2"/>
-                </svg>
+        <aside class="doc-summary" aria-label="Resumo da Política de Privacidade">
+          <p class="doc-summary__title">Em resumo</p>
+          <ul class="doc-summary__list">
+            <li>
+              <span class="doc-summary__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+              <span>
+                <strong>Nenhum dado sensível</strong>
+                <small>Sem senha, cartão, CPF, dados bancários ou checkout.</small>
               </span>
-              <div>
-                <strong>Finalidade limitada</strong>
-                <span>Ajudar na coleta de cupons disponíveis e operar o recurso opcional de afiliado.</span>
-              </div>
-            </div>
-            <div class="summary-item">
-              <span class="summary-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <path d="M12 3l7 3v5c0 4.5-2.9 8.5-7 10-4.1-1.5-7-5.5-7-10V6l7-3z"/>
-                  <path d="M8.5 12l2.2 2.2 4.8-5"/>
-                </svg>
+            </li>
+            <li>
+              <span class="doc-summary__icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+              <span>
+                <strong>Preferências no seu navegador</strong>
+                <small>O que é local fica local — e sai ao desinstalar.</small>
               </span>
-              <div>
-                <strong>Checkout protegido</strong>
-                <span>A extensão não atua em páginas de compra, pagamento, carrinho ou finalização.</span>
-              </div>
-            </div>
-            <div class="summary-item">
-              <span class="summary-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <circle cx="12" cy="12" r="9"/>
-                  <path d="M12 10v6"/>
-                  <path d="M12 7h.01"/>
-                </svg>
+            </li>
+            <li>
+              <span class="doc-summary__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <span>
+                <strong>Contato direto</strong>
+                <small><a href="mailto:n0k3contato@gmail.com">n0k3contato@gmail.com</a></small>
               </span>
-              <div>
-                <strong>Afiliado transparente</strong>
-                <span>Podemos receber comissão sem alterar o preço final.</span>
-              </div>
-            </div>
-            <div class="summary-item">
-              <span class="summary-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24">
-                  <circle cx="12" cy="12" r="9"/>
-                  <path d="M7.5 7.5l9 9"/>
-                </svg>
-              </span>
-              <div>
-                <strong>Sem venda de dados</strong>
-                <span>Os dados não são vendidos nem usados para publicidade personalizada.</span>
-              </div>
-            </div>
-          </div>
+            </li>
+          </ul>
         </aside>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap doc">
+    <aside class="toc" aria-label="Índice da Política de Privacidade">
+      <strong>Nesta política</strong>
+      <ol>
+        <li><a href="#dados-tratados" data-spy="dados-tratados">Dados tratados</a></li>
+        <li><a href="#dados-nao-coletados" data-spy="dados-nao-coletados">Dados não coletados</a></li>
+        <li><a href="#checkout" data-spy="checkout">Checkout</a></li>
+        <li><a href="#afiliado" data-spy="afiliado">Afiliado</a></li>
+        <li><a href="#uso" data-spy="uso">Uso dos dados</a></li>
+        <li><a href="#compartilhamento" data-spy="compartilhamento">Compartilhamento</a></li>
+        <li><a href="#seguranca" data-spy="seguranca">Segurança</a></li>
+        <li><a href="#retencao" data-spy="retencao">Retenção</a></li>
+        <li><a href="#direitos" data-spy="direitos">Seus direitos</a></li>
+        <li><a href="#contato" data-spy="contato">Contato</a></li>
+      </ol>
+    </aside>
+
+    <article class="doc__body">
+      <section id="dados-tratados" data-spy-section aria-labelledby="titulo-dados-tratados">
+        <h2 id="titulo-dados-tratados">Dados que a extensão pode tratar</h2>
+        <ul>
+          <li>URL do produto ou da página de cupons do Mercado Livre, Shopee ou AliExpress, usada para detectar a página atual, coletar cupons e, quando aplicável, solicitar a geração de um link de afiliado.</li>
+          <li>Textos e elementos visíveis nas páginas permitidas do Mercado Livre, Shopee e AliExpress, usados somente para identificar cupons, botões seguros de coleta e produtos exibidos.</li>
+          <li>O ID e a versão da extensão, enviados ao serviço próprio para controle operacional, compatibilidade e segurança.</li>
+          <li>Identificador técnico da instalação, gerado pelo serviço próprio para limitar o uso e permitir a revogação por instalação.</li>
+          <li>Preferências locais da extensão, como afiliado ativado ou desativado, redirecionamento automático ativado ou desativado, velocidade da coleta e estado ou resumo da última coleta.</li>
+          <li>Dados técnicos de segurança do serviço, como origem da requisição, status da resposta e URL do produto em formato reduzido, usados para aplicar limites de uso, realizar diagnósticos e prevenir abusos.</li>
+        </ul>
       </section>
 
-      <div class="content-layout">
-        <aside class="toc" aria-label="Índice da Política de Privacidade">
-          <strong>Nesta política</strong>
-          <nav>
-            <a href="#dados-tratados">Dados tratados</a>
-            <a href="#dados-nao-coletados">Dados não coletados</a>
-            <a href="#checkout">Checkout</a>
-            <a href="#afiliado">Afiliado</a>
-            <a href="#uso">Uso dos dados</a>
-            <a href="#compartilhamento">Compartilhamento</a>
-            <a href="#seguranca">Segurança</a>
-            <a href="#retencao">Retenção</a>
-            <a href="#contato">Contato</a>
-          </nav>
-        </aside>
+      <section id="dados-nao-coletados" data-spy-section aria-labelledby="titulo-dados-nao-coletados">
+        <h2 id="titulo-dados-nao-coletados">Dados que a extensão não coleta</h2>
+        <p>
+          O Cupom Livre não coleta senhas, dados de cartão, CPF, endereço, dados
+          bancários, informações de checkout, dados de pagamento, cookies, credenciais
+          de login, comunicações pessoais ou conteúdo de mensagens.
+        </p>
+        <div class="callout">
+          <svg class="icon" style="display:inline;width:1.05em;height:1.05em;vertical-align:-.18em;margin-right:.35em" aria-hidden="true"><use href="#i-shield"></use></svg>
+          A extensão também não coleta dados de saúde, crédito, empréstimos
+          ou informações destinadas a determinar elegibilidade financeira.
+        </div>
+      </section>
 
-        <article class="article-card">
-          <section class="section" id="dados-tratados">
-            <h2>Dados que a extensão pode tratar</h2>
-            <ul>
-              <li>URL do produto ou da página de cupons do Mercado Livre, Shopee ou AliExpress, usada para detectar a página atual, coletar cupons e, quando aplicável, solicitar a geração de um link de afiliado.</li>
-              <li>Textos e elementos visíveis nas páginas permitidas do Mercado Livre, Shopee e AliExpress, usados somente para identificar cupons, botões seguros de coleta e produtos exibidos.</li>
-              <li>O ID e a versão da extensão, enviados ao serviço próprio para controle operacional, compatibilidade e segurança.</li>
-              <li>Identificador técnico da instalação, gerado pelo serviço próprio para limitar o uso e permitir a revogação por instalação.</li>
-              <li>Preferências locais da extensão, como afiliado ativado ou desativado, redirecionamento automático ativado ou desativado, velocidade da coleta e estado ou resumo da última coleta.</li>
-              <li>Dados técnicos de segurança do serviço, como origem da requisição, status da resposta e URL do produto em formato reduzido, usados para aplicar limites de uso, realizar diagnósticos e prevenir abusos.</li>
-            </ul>
-          </section>
+      <section id="checkout" data-spy-section aria-labelledby="titulo-checkout">
+        <h2 id="titulo-checkout">Checkout e pagamento</h2>
+        <p>
+          A extensão não compra produtos, não finaliza pedidos, não realiza
+          pagamentos e não atua em páginas de checkout, pagamento, carrinho,
+          compras, frete, cobrança ou finalização de pedidos.
+        </p>
+        <div class="callout callout--warn">
+          <svg class="icon" style="display:inline;width:1.05em;height:1.05em;vertical-align:-.18em;margin-right:.35em" aria-hidden="true"><use href="#i-lock"></use></svg>
+          Quando uma página sensível é detectada, a extensão bloqueia
+          os recursos de afiliado e de coleta.
+        </div>
+      </section>
 
-          <section class="section" id="dados-nao-coletados">
-            <h2>Dados que a extensão não coleta</h2>
-            <p>
-              O Cupom Livre não coleta senhas, dados de cartão, CPF, endereço, dados
-              bancários, informações de checkout, dados de pagamento, cookies, credenciais
-              de login, comunicações pessoais ou conteúdo de mensagens.
-            </p>
-            <div class="notice">
-              A extensão também não coleta dados de saúde, crédito, empréstimos
-              ou informações destinadas a determinar elegibilidade financeira.
-            </div>
-          </section>
+      <section id="afiliado" data-spy-section aria-labelledby="titulo-afiliado">
+        <h2 id="titulo-afiliado">Afiliado</h2>
+        <p>
+          A extensão pode gerar e abrir links de afiliado em marketplaces compatíveis,
+          incluindo Mercado Livre, Shopee e AliExpress quando esse recurso estiver
+          disponível para a plataforma. Podemos receber comissão por compras elegíveis.
+          O uso do afiliado não altera o preço final para o usuário.
+        </p>
+        <p>
+          O usuário pode desativar ou reativar o afiliado e o redirecionamento
+          automático nas configurações da extensão.
+        </p>
+      </section>
 
-          <section class="section" id="checkout">
-            <h2>Checkout e pagamento</h2>
-            <p>
-              A extensão não compra produtos, não finaliza pedidos, não realiza
-              pagamentos e não atua em páginas de checkout, pagamento, carrinho,
-              compras, frete, cobrança ou finalização de pedidos.
-            </p>
-            <div class="notice warning">
-              Quando uma página sensível é detectada, a extensão bloqueia
-              os recursos de afiliado e de coleta.
-            </div>
-          </section>
+      <section id="uso" data-spy-section aria-labelledby="titulo-uso">
+        <h2 id="titulo-uso">Como os dados são usados</h2>
+        <ul>
+          <li>Identificar páginas compatíveis do Mercado Livre, Shopee e AliExpress.</li>
+          <li>Coletar cupons quando o usuário solicita.</li>
+          <li>Gerar um link de afiliado por meio do serviço próprio.</li>
+          <li>Aplicar limites de uso por instalação.</li>
+          <li>Diagnosticar erros operacionais sem registrar credenciais ou dados sensíveis completos.</li>
+        </ul>
+      </section>
 
-          <section class="section" id="afiliado">
-            <h2>Afiliado</h2>
-            <p>
-              A extensão pode gerar e abrir links de afiliado em marketplaces compatíveis, incluindo Mercado Livre, Shopee e AliExpress quando esse recurso estiver disponível para a plataforma.
-              Podemos receber comissão por compras elegíveis. O uso do afiliado
-              não altera o preço final para o usuário.
-            </p>
-            <p>
-              O usuário pode desativar ou reativar o afiliado e o redirecionamento
-              automático nas configurações da extensão.
-            </p>
-          </section>
+      <section id="compartilhamento" data-spy-section aria-labelledby="titulo-compartilhamento">
+        <h2 id="titulo-compartilhamento">Compartilhamento</h2>
+        <p>
+          Não vendemos dados pessoais nem usamos dados para publicidade
+          personalizada. A URL do produto pode ser enviada ao serviço próprio
+          do Cupom Livre apenas para gerar o link de afiliado solicitado e operar
+          a extensão.
+        </p>
+      </section>
 
-          <section class="section" id="uso">
-            <h2>Como os dados são usados</h2>
-            <ul>
-              <li>Identificar páginas compatíveis do Mercado Livre, Shopee e AliExpress.</li>
-              <li>Coletar cupons quando o usuário solicita.</li>
-              <li>Gerar um link de afiliado por meio do serviço próprio.</li>
-              <li>Aplicar limites de uso por instalação.</li>
-              <li>Diagnosticar erros operacionais sem registrar credenciais ou dados sensíveis completos.</li>
-            </ul>
-          </section>
+      <section id="seguranca" data-spy-section aria-labelledby="titulo-seguranca">
+        <h2 id="titulo-seguranca">Segurança</h2>
+        <p>
+          A comunicação com o serviço de apoio usa HTTPS em produção.
+          Os registros técnicos são configurados para evitar o armazenamento de credenciais,
+          cookies, cabeçalhos sensíveis ou identificadores completos. As URLs registradas
+          em logs são reduzidas sempre que possível.
+        </p>
+      </section>
 
-          <section class="section" id="compartilhamento">
-            <h2>Compartilhamento</h2>
-            <p>
-              Não vendemos dados pessoais nem usamos dados para publicidade
-              personalizada. A URL do produto pode ser enviada ao serviço próprio
-              do Cupom Livre apenas para gerar o link de afiliado solicitado e operar
-              a extensão.
-            </p>
-          </section>
+      <section id="retencao" data-spy-section aria-labelledby="titulo-retencao">
+        <h2 id="titulo-retencao">Retenção</h2>
+        <p>
+          As preferências locais ficam armazenadas no navegador do usuário e
+          podem ser removidas ao limpar os dados da extensão ou desinstalá-la.
+        </p>
+        <p>
+          Identificadores técnicos da instalação e dados operacionais podem
+          ser mantidos enquanto a instalação estiver ativa. Os logs operacionais
+          podem ser mantidos temporariamente para segurança, diagnóstico e
+          prevenção de abusos.
+        </p>
+      </section>
 
-          <section class="section" id="seguranca">
-            <h2>Segurança</h2>
-            <p>
-              A comunicação com o serviço de apoio usa HTTPS em produção.
-              Os registros técnicos são configurados para evitar o armazenamento de credenciais,
-              cookies, cabeçalhos sensíveis ou identificadores completos. As URLs registradas
-              em logs são reduzidas sempre que possível.
-            </p>
-          </section>
+      <section id="direitos" data-spy-section aria-labelledby="titulo-direitos">
+        <h2 id="titulo-direitos">Seus direitos como titular de dados</h2>
+        <p>
+          Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar a
+          confirmação da existência de tratamento, o acesso, a correção, a anonimização ou a eliminação
+          de dados, a portabilidade, a informação sobre compartilhamento e a revogação do consentimento.
+        </p>
+        <p>
+          Os pedidos são atendidos pelo e-mail
+          <a href="mailto:n0k3contato@gmail.com">n0k3contato@gmail.com</a>. Para revogar uma instalação
+          específica, informe o identificador técnico da instalação ou a versão da extensão usada — não é
+          necessário enviar senha, CPF ou dados de pagamento, que a extensão não possui.
+        </p>
+      </section>
 
-          <section class="section" id="retencao">
-            <h2>Retenção</h2>
-            <p>
-              As preferências locais ficam armazenadas no navegador do usuário e
-              podem ser removidas ao limpar os dados da extensão ou desinstalá-la.
-            </p>
-            <p>
-              Identificadores técnicos da instalação e dados operacionais podem
-              ser mantidos enquanto a instalação estiver ativa. Os logs operacionais
-              podem ser mantidos temporariamente para segurança, diagnóstico e
-              prevenção de abusos.
-            </p>
-          </section>
+      <section id="contato" data-spy-section aria-labelledby="titulo-contato">
+        <h2 id="titulo-contato">Contato</h2>
+        <h3>Canais de contato</h3>
+        <p>
+          Para solicitar informações, revogar uma instalação ou pedir a remoção de
+          dados operacionais associados a uma instalação, entre em contato pelo e-mail
+          <a href="mailto:n0k3contato@gmail.com"><svg class="icon" style="display:inline;width:.95em;height:.95em;vertical-align:-.14em" aria-hidden="true"><use href="#i-mail"></use></svg> n0k3contato@gmail.com</a>
+          ou pela página da extensão na
+          <a href="https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco" target="_blank" rel="noopener">Chrome Web Store<svg class="icon" style="display:inline;width:.9em;height:.9em;vertical-align:-.1em" aria-hidden="true"><use href="#i-external"></use></svg></a>.
+        </p>
+      </section>
+    </article>
+  </div>
+</main>
 
-          <section class="section" id="contato">
-            <h2>Contato</h2>
-            <p>
-              Para solicitar informações, revogar uma instalação ou pedir a remoção de
-              dados operacionais associados a uma instalação, entre em contato pelo e-mail
-              <a href="mailto:n0k3contato@gmail.com">n0k3contato@gmail.com</a> ou pela página da extensão na Chrome Web Store.
-            </p>
-          </section>
-        </article>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="../" aria-label="Cupom Livre — página inicial">
+          <img class="brand__img" src="../assets/icon-128.png" alt="" width="46" height="46" decoding="async">
+          <span class="brand__text">
+            <strong>Cupom Livre</strong>
+            <small>Extensão para Chrome</small>
+          </span>
+        </a>
+        <p>
+          Uma extensão gratuita para reunir cupons do Mercado Livre, Shopee e AliExpress —
+          com coleta em 1 clique e coleta automática por plataforma.
+        </p>
       </div>
 
-      <footer>
-        © 2026 Cupom Livre. Desenvolvido e mantido de forma independente. Contato: <a href="mailto:n0k3contato@gmail.com">n0k3contato@gmail.com</a>. <a href="/">Voltar à página inicial</a>.
-      </footer>
-    </main>
-  </body>
+      <div>
+        <h2 class="footer__title">Navegar</h2>
+        <ul class="footer__list">
+          <li><a href="../">Início</a></li>
+          <li><a href="../#plataformas">Plataformas</a></li>
+          <li><a href="../#como-funciona">Como funciona</a></li>
+          <li><a href="../#duvidas">Dúvidas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h2 class="footer__title">Projeto</h2>
+        <ul class="footer__list">
+          <li><a href="../privacidade/">Política de privacidade</a></li>
+          <li>
+            <a href="https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco" target="_blank" rel="noopener">
+              Chrome Web Store
+              <svg class="icon" style="display:inline;width:.9em;height:.9em;vertical-align:-.1em" aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+          </li>
+          <li><a href="mailto:n0k3contato@gmail.com">n0k3contato@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer__legal">
+      O Cupom Livre é um projeto independente e não possui vínculo oficial, patrocínio ou endosso do
+      Mercado Livre, da Shopee ou do AliExpress. As marcas citadas pertencem aos seus respectivos
+      titulares. Quando aplicável, links de afiliado podem gerar comissão sem alterar o preço final.
+    </p>
+
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Cupom Livre. Todos os direitos reservados.</span>
+      <span>Feito no Brasil · Documento e site em português (pt-BR)</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/site.js" defer></script>
+</body>
 </html>

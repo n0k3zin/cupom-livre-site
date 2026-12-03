@@ -1,0 +1,28 @@
+{
+  "name": "Cupom Livre",
+  "short_name": "Cupom Livre",
+  "description": "Colete cupons do Mercado Livre, Shopee e AliExpress direto no navegador, em 1 clique ou no automático.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f9fe",
+  "theme_color": "#1869e7",
+  "categories": ["shopping", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icon-48.png",
+      "sizes": "48x48",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
