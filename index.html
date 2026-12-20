@@ -307,14 +307,25 @@
         </ul>
       </div>
 
-      <figure class="shot">
+      <figure class="shot" aria-label="Demonstração do Cupom Livre">
+        <div class="shot-frame">
         <picture>
           <source type="image/webp" srcset="assets/hero-scene.webp">
           <img src="assets/hero-scene.png" width="1240" height="880"
                alt="Janela do navegador com as abas do Mercado Livre, Shopee e AliExpress ao lado do popup da extensão Cupom Livre, com as plataformas monitoradas e o resumo de cupons."
                fetchpriority="high" decoding="async">
         </picture>
-        <figcaption>Interface real da extensão</figcaption>
+          <img class="shot-result" src="assets/cupom-aplicado.webp" width="1489" height="1056"
+               alt="Exemplo no Mercado Livre com cartão do Cupom Livre, confetes e aviso de R$ 15 de desconto. O total passa de R$ 378 para R$ 363." aria-hidden="true" fetchpriority="low" decoding="async">
+        </div>
+        <figcaption>
+          <span>Coleta automática de cupons</span>
+          <div class="shot-controls" hidden>
+            <button type="button" aria-label="Mostrar coleta automática" aria-pressed="true"></button>
+            <button type="button" aria-label="Mostrar exemplo de desconto" aria-pressed="false"></button>
+            <button type="button" aria-label="Pausar apresentação">Ⅱ</button>
+          </div>
+        </figcaption>
       </figure>
     </div>
   </section>

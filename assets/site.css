@@ -525,7 +525,7 @@ b {
 }
 
 .hero::before {
-  inset: -40% -10% auto -10%;
+  inset: -40% 0 auto;
   height: 130%;
   background:
     radial-gradient(780px 420px at 80% 0%, rgba(24, 105, 231, 0.18), transparent 62%),
@@ -646,6 +646,39 @@ b {
   margin: 0 0 0 auto;
 }
 
+.shot-frame { position: relative; }
+.shot .shot-result {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  transition: opacity .6s ease;
+}
+.shot-result[aria-hidden="false"] { opacity: 1; }
+.shot-controls:not([hidden]) { display: flex; justify-content: center; margin-top: 3px; }
+.shot-controls button {
+  background: transparent;
+  color: var(--brand);
+  border: 0;
+  width: 36px;
+  height: 34px;
+  padding: 0;
+  cursor: pointer;
+  font-weight: 800;
+}
+.shot-controls [aria-pressed]::before {
+  display: block;
+  content: "";
+  margin: auto;
+  width: 9px;
+  height: 9px;
+  border-radius: 8px;
+  background: var(--muted);
+}
+.shot-controls [aria-pressed=true]::before { width: 24px; background: var(--brand); }
+@media (prefers-reduced-motion: reduce) {
+  .shot .shot-result { transition: none; }
+}
 .shot picture {
   display: block;
 }
@@ -659,6 +692,7 @@ b {
 }
 
 .shot figcaption {
+  min-height: 58px;
   margin-top: 0.9rem;
   text-align: center;
   font-size: 11.5px;

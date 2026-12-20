@@ -12,6 +12,46 @@
 
   var root = document.documentElement;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const shot = document.querySelector(".shot-frame");
+  if (shot) {
+    const controls = shot.parentElement.querySelector(".shot-controls");
+    const caption = shot.parentElement.querySelector("figcaption span");
+    const [first, second, toggle] = controls.querySelectorAll("button");
+    const result = shot.querySelector(".shot-result");
+    let active = false;
+    let playing = !reduceMotion.matches;
+    let visible = false;
+    let timer;
+    function display(showResult) {
+      active = showResult;
+      shot.querySelector("picture").setAttribute("aria-hidden", String(active));
+      result.setAttribute("aria-hidden", String(!active));
+      first.setAttribute("aria-pressed", String(!active));
+      second.setAttribute("aria-pressed", String(active));
+      caption.textContent = active ? "Exemplo de cupom aplicado" : "Coleta automática de cupons";
+    }
+    function schedule() {
+      clearInterval(timer);
+      toggle.textContent = playing ? "Ⅱ" : "▶";
+      toggle.setAttribute("aria-label", playing ? "Pausar apresentação" : "Iniciar apresentação");
+      if (playing && visible && !document.hidden) timer = setInterval(() => display(!active), 5500);
+    }
+    result.decode().then(() => {
+      controls.hidden = false;
+      [first, second].forEach(button => button.addEventListener("click", () => {
+        playing = false;
+        display(button === second);
+        schedule();
+      }));
+      toggle.addEventListener("click", () => { playing = !playing; schedule(); });
+      document.addEventListener("visibilitychange", schedule);
+      reduceMotion.addEventListener("change", () => { playing = !reduceMotion.matches; schedule(); });
+      new IntersectionObserver(([entry]) => {
+        visible = entry.isIntersecting;
+        schedule();
+      }).observe(shot);
+    }).catch(() => { /* A primeira imagem permanece disponível. */ });
+  }
   var header = document.querySelector("[data-header]");
   var headerOffset = function () {
     return header ? header.offsetHeight : 72;
