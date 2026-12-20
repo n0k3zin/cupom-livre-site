@@ -1586,7 +1586,7 @@ b {
 .doc-hero::before {
   content: "";
   position: absolute;
-  inset: -22% -10% auto -10%;
+  inset: -22% 0 auto;
   height: 125%;
   z-index: -1;
   background:
