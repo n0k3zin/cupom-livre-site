@@ -41,7 +41,13 @@
   })();
 </script>
 
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=carousel2">
+<style>
+  /* A segunda cena nunca deve ocupar uma linha própria, mesmo sem o CSS externo. */
+  .shot-frame { position: relative; }
+  .shot-frame .shot-result { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .shot-result[aria-hidden="true"] { opacity: 0; }
+</style>
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cupom Livre">
@@ -741,6 +747,6 @@
 </footer>
 
 <script src="/assets/origem.js" defer></script>
-<script src="assets/site.js" defer></script>
+<script src="assets/site.js?v=carousel2" defer></script>
 </body>
 </html>
