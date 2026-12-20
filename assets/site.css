@@ -709,12 +709,11 @@ b {
 .shot-toggle:active { transform: scale(.94); }
 .shot-toggle.paused g, .shot-toggle:not(.paused) path { display: none; }
 .shot-controls.running [aria-pressed=true]::after {
-  transform-origin: left center;
   animation: shot-fill 5.5s linear forwards;
 }
 @keyframes shot-fill {
-  from { transform: scaleX(.16); }
-  to { transform: scaleX(1); }
+  from { clip-path: inset(0 42px 0 0 round 4px); }
+  to { clip-path: inset(0 0 0 0 round 4px); }
 }
 .shot picture {
   display: block;
