@@ -19,7 +19,7 @@
     const [first, second, toggle] = controls.querySelectorAll("button");
     const result = shot.querySelector(".shot-result");
     let active = false;
-    let playing = !reduceMotion.matches;
+    let playing = true;
     let visible = false;
     let timer;
     function display(showResult) {
@@ -32,20 +32,19 @@
     }
     function schedule() {
       clearInterval(timer);
-      toggle.textContent = playing ? "Ⅱ" : "▶";
+      toggle.classList.toggle("paused", !playing);
+      controls.classList.toggle("running", playing && visible && !document.hidden);
       toggle.setAttribute("aria-label", playing ? "Pausar apresentação" : "Iniciar apresentação");
       if (playing && visible && !document.hidden) timer = setInterval(() => display(!active), 5500);
     }
     result.decode().then(() => {
       controls.hidden = false;
       [first, second].forEach(button => button.addEventListener("click", () => {
-        playing = false;
         display(button === second);
         schedule();
       }));
       toggle.addEventListener("click", () => { playing = !playing; schedule(); });
       document.addEventListener("visibilitychange", schedule);
-      reduceMotion.addEventListener("change", () => { playing = !reduceMotion.matches; schedule(); });
       new IntersectionObserver(([entry]) => {
         visible = entry.isIntersecting;
         schedule();

@@ -41,7 +41,7 @@
   })();
 </script>
 
-<link rel="stylesheet" href="assets/site.css?v=carousel2">
+<link rel="stylesheet" href="assets/site.css?v=carousel3">
 <style>
   /* A segunda cena nunca deve ocupar uma linha própria, mesmo sem o CSS externo. */
   .shot-frame { position: relative; }
@@ -329,7 +329,12 @@
           <div class="shot-controls" hidden>
             <button type="button" aria-label="Mostrar coleta automática" aria-pressed="true"></button>
             <button type="button" aria-label="Mostrar exemplo de desconto" aria-pressed="false"></button>
-            <button type="button" aria-label="Pausar apresentação">Ⅱ</button>
+            <button type="button" class="shot-toggle" aria-label="Pausar apresentação">
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <g><rect x="4" y="3" width="4" height="14" rx="1.6"/><rect x="12" y="3" width="4" height="14" rx="1.6"/></g>
+                <path d="M5 4.2Q5 2 7 3.2L17 9Q18.6 10 17 11L7 16.8Q5 18 5 15.8Z"/>
+              </svg>
+            </button>
           </div>
         </figcaption>
       </figure>
@@ -747,6 +752,6 @@
 </footer>
 
 <script src="/assets/origem.js" defer></script>
-<script src="assets/site.js?v=carousel2" defer></script>
+<script src="assets/site.js?v=carousel3" defer></script>
 </body>
 </html>

@@ -655,27 +655,63 @@ b {
   transition: opacity .85s cubic-bezier(.45,0,.25,1);
 }
 .shot-result[aria-hidden="false"] { opacity: 1; }
-.shot-controls:not([hidden]) { display: flex; justify-content: center; margin-top: 3px; }
+.shot-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin: 10px auto 0;
+  padding: 4px 5px 4px 10px;
+  background: var(--surface);
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(16,51,112,.09);
+}
 .shot-controls button {
-  background: transparent;
-  color: var(--brand);
+  display: grid;
+  place-items: center;
   border: 0;
-  width: 36px;
-  height: 34px;
+  background: none;
   padding: 0;
+  height: 34px;
+  border-radius: 999px;
   cursor: pointer;
-  font-weight: 800;
 }
-.shot-controls [aria-pressed]::before {
-  display: block;
+.shot-controls [aria-pressed] { width: 30px; }
+.shot-controls [aria-pressed=true] { width: 62px; }
+.shot-controls [aria-pressed]::before,
+.shot-controls [aria-pressed=true]::after {
   content: "";
-  margin: auto;
-  width: 9px;
-  height: 9px;
-  border-radius: 8px;
-  background: var(--muted);
+  grid-area: 1 / 1;
+  height: 8px;
+  width: 8px;
+  border-radius: 999px;
+  background: var(--line-2);
 }
-.shot-controls [aria-pressed=true]::before { width: 24px; background: var(--brand); }
+.shot-controls [aria-pressed=false]:hover::before { background: var(--brand); }
+.shot-controls [aria-pressed=true]::before {
+  width: 50px;
+  background: color-mix(in srgb, var(--brand) 20%, var(--surface));
+}
+.shot-controls [aria-pressed=true]::after {
+  justify-self: start;
+  margin-left: 6px;
+  width: 50px;
+  background: linear-gradient(90deg,#125cf2,#39a7ff);
+}
+.shot-controls .shot-toggle {
+  width: 34px;
+  margin-left: 6px;
+  color: white;
+  background: linear-gradient(145deg,#287aff,#0749da);
+  box-shadow: 0 2px 6px #125cf233;
+}
+.shot-toggle:hover { filter: brightness(1.1); }
+.shot-toggle:active { transform: scale(.94); }
+.shot-toggle.paused g, .shot-toggle:not(.paused) path { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .shot-controls.running [aria-pressed=true]::after { animation: shot-fill 5.5s linear; }
+  @keyframes shot-fill { from { width: 8px; } to { width: 50px; } }
+}
 @media (prefers-reduced-motion: reduce) {
   .shot .shot-result { transition: none; }
 }
@@ -692,7 +728,7 @@ b {
 }
 
 .shot figcaption {
-  min-height: 58px;
+  min-height: 76px;
   margin-top: 0.9rem;
   text-align: center;
   font-size: 11.5px;
