@@ -708,12 +708,13 @@ b {
 .shot-toggle:hover { filter: brightness(1.1); }
 .shot-toggle:active { transform: scale(.94); }
 .shot-toggle.paused g, .shot-toggle:not(.paused) path { display: none; }
-@media (prefers-reduced-motion: no-preference) {
-  .shot-controls.running [aria-pressed=true]::after { animation: shot-fill 5.5s linear; }
-  @keyframes shot-fill { from { width: 8px; } to { width: 50px; } }
+.shot-controls.running [aria-pressed=true]::after {
+  transform-origin: left center;
+  animation: shot-fill 5.5s linear forwards;
 }
-@media (prefers-reduced-motion: reduce) {
-  .shot .shot-result { transition: none; }
+@keyframes shot-fill {
+  from { transform: scaleX(.16); }
+  to { transform: scaleX(1); }
 }
 .shot picture {
   display: block;
@@ -2241,6 +2242,10 @@ html:not(.js) .panel[hidden] {
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
+
+  /* Preserve apenas a dissolução breve e a indicação de tempo do carrossel. */
+  .shot .shot-result { transition-duration: .35s !important; }
+  .shot-controls.running [aria-pressed=true]::after { animation-duration: 5.5s !important; }
 
   .js .reveal {
     opacity: 1;
