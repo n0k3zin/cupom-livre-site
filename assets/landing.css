@@ -72,3 +72,6 @@ body{font-family:Manrope,Arial,sans-serif;background:var(--surface)}
 #simulate{scroll-margin-top:55vh}
 @media(min-width:365px) and (max-width:540px){.site-header .brand__text{display:block}}
 @media(min-width:900px) and (max-width:1050px){.ticket{top:-37px}}
+
+/* Reserve espaço até a demonstração ficar interativa. */
+#simulate[hidden]{display:block;visibility:hidden}

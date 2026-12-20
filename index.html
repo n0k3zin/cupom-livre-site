@@ -62,7 +62,53 @@
 <meta name="twitter:image:alt" content="Capa do Cupom Livre: “Nunca mais procure cupom. A extensão coleta por você.”">
 
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Cupom Livre","applicationCategory":"BrowserApplication","operatingSystem":"Chrome","url":"https://cupomlivre.net/","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://cupomlivre.net/#site",
+      "url": "https://cupomlivre.net/",
+      "name": "Cupom Livre",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cupomlivre.net/",
+      "name": "Cupom Livre | Cupons automáticos no Mercado Livre, Shopee e AliExpress",
+      "isPartOf": {
+        "@id": "https://cupomlivre.net/#site"
+      },
+      "inLanguage": "pt-BR",
+      "mainEntity": {
+        "@id": "https://cupomlivre.net/#extensao"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cupomlivre.net/#extensao",
+      "name": "Cupom Livre",
+      "url": "https://cupomlivre.net/",
+      "installUrl": "https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco",
+      "sameAs": "https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco",
+      "image": "https://cupomlivre.net/assets/icon-128.png",
+      "applicationCategory": "BrowserApplication",
+      "softwareRequirements": "Google Chrome",
+      "inLanguage": "pt-BR",
+      "description": "Extensão grátis para Chrome. Colete cupons automaticamente no Mercado Livre, Shopee e AliExpress e teste descontos com um clique antes de pagar.",
+      "featureList": [
+        "Coleta automática de cupons por loja",
+        "Verificação de descontos no carrinho e no checkout"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL",
+        "url": "https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco"
+      }
+    }
+  ]
+}
 </script>
 </head>
 
@@ -139,8 +185,8 @@
  <div class="wrap split">
   <div class="pitch">
    <p class="eyeline"><span></span> Extensão gratuita para Chrome</p>
-   <h1>Cupons no automático.<br><em>Desconto em<br>um clique.</em></h1>
-   <p class="lead">O Cupom Livre coleta cupons enquanto você navega. No carrinho ou no checkout, clique para testar os disponíveis e buscar o menor total.</p>
+   <h1>Cupons no automático. <br><em>Desconto em <br>um clique.</em></h1>
+   <p class="lead">O Cupom Livre coleta cupons do Mercado Livre, Shopee e AliExpress enquanto você navega. No carrinho ou no checkout, clique para testar os disponíveis e buscar o menor total.</p>
    <div class="actions"><a class="btn btn--primary btn--lg install" href="https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco?utm_source=cupomlivre.net&amp;utm_medium=referral&amp;utm_campaign=site_home_3" referrerpolicy="no-referrer" target="_blank" rel="noopener"><svg width="25" height="25" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="white"/><path fill="#ea4335" d="M3 8A15 15 0 0 1 29 9H16L10 20Z"/><path fill="#34a853" d="M3 8L16 30A15 15 0 0 1 3 8"/><path fill="#fbbc04" d="M29 9A15 15 0 0 1 16 31L22 19L16 9Z"/><circle cx="16" cy="16" r="6.6" fill="#2585ff" stroke="white" stroke-width="2"/></svg>Adicionar ao Chrome</a><a href="#como-funciona">Como funciona ↓</a></div>
    <div class="stores" aria-label="Lojas compatíveis">
     <img src="assets/logo-mercado-livre.png" alt="Mercado Livre" width="103" height="36">
@@ -315,6 +361,10 @@
 <div class="wrap split">
  <div id="privacidade"><p class="eyeline">Dúvidas frequentes</p><h2>Você decide quando comprar.</h2><p class="lead">O assistente verifica cupons. Só você confirma o pedido e o pagamento na loja.</p><a href="privacidade/">Privacidade da versão 1.0.14 →</a></div>
  <div class="faq">
+<details class="faq__item"><summary>Como usar cupons no Mercado Livre?</summary><p class="faq__answer">Selecione os produtos no carrinho e clique em “Aplicar cupons” no cartão Cupom Livre. Se mudar a seleção, confira o desconto no resumo e use “Reaplicar cupons” para verificar outras opções.</p></details>
+<details class="faq__item"><summary>Como combinar cupons na Shopee?</summary><p class="faq__answer">No checkout, use o cartão para testar cupons de loja, de desconto e de frete. A Shopee define quais podem ser usados juntos. Compare o total com o frete e o desconto da forma de pagamento.</p></details>
+<details class="faq__item"><summary>Por que um cupom do AliExpress não entrou na compra?</summary><p class="faq__answer">O cupom pode exigir um valor mínimo em produtos elegíveis. Confira os itens selecionados e o mínimo indicado no cartão. No checkout, teste os códigos disponíveis antes de fazer o pedido.</p></details>
+
 <details class="faq__item"><summary>Quanto custa usar o Cupom Livre?</summary><p class="faq__answer">A instalação e o uso são gratuitos. Podemos receber comissão por compras elegíveis via links de afiliado, sem custo adicional para você.</p></details>
 <details class="faq__item"><summary>O desconto é garantido?</summary><p class="faq__answer">Cada loja define quais itens participam, o valor mínimo e a validade. Se nenhum cupom se aplicar, é possível continuar a compra normalmente.</p></details>
 <details class="faq__item"><summary>Já tenho um cupom. Posso testar outros?</summary><p class="faq__answer">Sim. Use “Reaplicar cupons” para buscar outras opções e confira o valor final da loja, incluindo frete e descontos de pagamento.</p></details>
