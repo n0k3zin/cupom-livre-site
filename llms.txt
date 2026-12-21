@@ -1,0 +1,41 @@
+# Cupom Livre
+
+> Cupom Livre é uma extensão gratuita para Google Chrome que coleta cupons do Mercado Livre, da Shopee e do AliExpress, manualmente ou em intervalos configuráveis, e mantém os cupons coletados prontos para a compra. Opera em segundo plano por padrão, também tem modo visível, não realiza pagamentos nem finaliza pedidos, e não coleta senhas, dados de cartão, CPF ou dados bancários.
+
+## O que é
+
+- Nome: Cupom Livre
+- Tipo: extensão de navegador para Google Chrome ou navegador compatível com extensões do Chrome, em computadores
+- Plataformas com coleta de cupons: Mercado Livre, Shopee e AliExpress
+- Preço: gratuita, instalada pela Chrome Web Store
+- Coleta: manual com o botão de coletar agora ou automática com recorrência configurável por plataforma
+- Modos: discreto em segundo plano (padrão de fábrica) e visível com a janela em primeiro plano
+- Ao instalar, as recorrências ficam desligadas por padrão; a pessoa usuária liga o que quiser e define o intervalo
+- Resumo de cupons coletados por dia, semana e mês
+- No carrinho e no checkout, o assistente pode testar cupons; ele não paga nem finaliza pedidos
+- Projeto independente, sem vínculo oficial, patrocínio ou endosso do Mercado Livre, da Shopee ou do AliExpress. Quando aplicável, links de afiliado podem gerar comissão sem alterar o preço final.
+
+## Como funciona
+
+1. Instale pela Chrome Web Store e escolha as plataformas ativas.
+2. Ligue a recorrência com o intervalo desejado, ou colete na hora.
+3. Compre com o cupom já coletado, sem procurar nem copiar código.
+
+## Links
+
+- Site: https://cupomlivre.net/
+- Chrome Web Store: https://chromewebstore.google.com/detail/cupom-livre/efiamjmheejfnojcodpmjiacbbbmdoco
+- Política de privacidade: https://cupomlivre.net/privacidade/
+- Contato: mailto:n0k3contato@gmail.com
+
+## Privacidade
+
+A política de privacidade descreve os dados tratados, os dados não coletados, checkout, afiliado, medição, segurança, retenção e contato. Última atualização registrada na página: 2026-12-20.
+
+## Dúvidas comuns
+
+- É gratuito? Sim. A extensão é gratuita e instalada pela Chrome Web Store.
+- Já vem coletando sozinha? Não. De fábrica, as recorrências ficam desligadas e o modo é o discreto.
+- Coleta senhas ou dados do cartão? Não coleta senhas, dados de cartão, CPF ou dados bancários.
+- Interfere no checkout? Pode testar cupons no carrinho e no checkout; não paga nem finaliza pedidos.
+- Funciona em celulares? Foi desenvolvido para Google Chrome em computadores compatíveis com extensões.
